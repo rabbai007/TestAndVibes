@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.0] — 2026-12-07
+
 ### Added
 
 - **Authenticated scanning (`VIBECHECK_AUTH_HEADER` + `--auth-check PATH`).**
@@ -912,7 +914,8 @@ consolidated report plus a CI-friendly exit code.
 - Complementary to [benavlabs/vibe-check](https://github.com/benavlabs/vibe-check)
   (a checklist + AI-rules approach); VibeCheck adds the executable automation layer.
 
-[Unreleased]: https://github.com/rabbai007/TestAndVibes/compare/v0.13.0...HEAD
+[Unreleased]: https://github.com/rabbai007/TestAndVibes/compare/v0.14.0...HEAD
+[0.14.0]: https://github.com/rabbai007/TestAndVibes/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/rabbai007/TestAndVibes/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/rabbai007/TestAndVibes/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/rabbai007/TestAndVibes/compare/v0.10.0...v0.11.0
